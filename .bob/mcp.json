@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tenable-mcp": {
+      "command": "node",
+      "args": ["C:\\Users\\<you>\\repos\\bob\\projects\\tenable-mcp\\build\\index.js"],
+      "env": {
+        "TENABLE_ACCESS_KEY": "${env:TENABLE_ACCESS_KEY}",
+        "TENABLE_SECRET_KEY": "${env:TENABLE_SECRET_KEY}"
+      }
+    }
+  }
+}
